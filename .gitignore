@@ -1,0 +1,5 @@
+.env
+scrapers/etf_scraper.py
+.idea
+ARCHITECTURE.txt
+scrapers/__pycache__/
